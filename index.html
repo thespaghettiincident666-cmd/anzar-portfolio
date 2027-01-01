@@ -170,6 +170,65 @@ footer{padding:20px 0}
 }
 
 </style>
+
+<style id="anzar-layout-correction">
+/* Correction des césures et restitution de l'espace */
+:root{--max:1180px}
+.wrap{width:min(var(--max),calc(100% - 64px))}
+p,h1,h2,h3,h4,span,a{hyphens:none;-webkit-hyphens:none;word-break:normal;overflow-wrap:normal}
+p{text-wrap:pretty}
+.hero{padding-top:78px;padding-bottom:66px}
+.hero-copy{max-width:760px}
+.hero-aside{max-width:780px}
+.section{padding-top:70px;padding-bottom:70px}
+.section-head{max-width:900px;margin-bottom:32px}
+.section-head p{max-width:760px}
+.expertise article{padding:24px 23px;min-height:190px}
+.expertise p{text-align:left}
+.stack-groups{max-width:1020px}
+.stack-group{padding:20px 22px}
+.project-feature{grid-template-columns:1fr 1fr}
+.project-image{min-height:480px}
+.store-preview{height:480px}
+.project-content{padding:38px 42px}
+.project-content>p{max-width:580px;margin-left:auto;margin-right:auto}
+.project-facts{column-gap:20px;row-gap:15px}
+.project-details{grid-template-columns:repeat(3,minmax(0,1fr))}
+.detail{padding:23px 25px}
+.method{grid-template-columns:repeat(4,minmax(0,1fr));gap:28px}
+.method article{min-width:0}
+.method p{text-align:left;hyphens:none;overflow-wrap:normal;line-height:1.75}
+.contact{padding-top:76px;padding-bottom:72px}
+.contact-layout{grid-template-columns:1fr 1.05fr;gap:58px}
+.contact-intro>p{max-width:510px}
+@media(max-width:1000px){
+ .wrap{width:calc(100% - 48px)}
+ .method{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px}
+ .project-content{padding:30px}
+}
+@media(max-width:650px){
+ .wrap{width:calc(100% - 34px)}
+ .hero{padding-top:52px;padding-bottom:46px}
+ .section{padding-top:52px;padding-bottom:52px}
+ .section-head{margin-bottom:24px}
+ .expertise article{padding:18px 17px;min-height:0}
+ .expertise p{text-align:left}
+ .stack-group{padding:15px 12px}
+ .project-feature{grid-template-columns:1fr}
+ .project-image{min-height:340px}
+ .store-preview{height:340px}
+ .project-content{padding:26px 22px}
+ .project-details{grid-template-columns:1fr}
+ .detail{padding:18px 20px}
+ .method{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 18px}
+ .method p{text-align:left}
+ .contact{padding-top:54px;padding-bottom:50px}
+}
+@media(max-width:390px){
+ .method{grid-template-columns:1fr}
+}
+</style>
+
 </head>
 <body>
 <header><div class="wrap"><nav>
