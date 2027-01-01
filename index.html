@@ -231,7 +231,8 @@ p{text-wrap:pretty}
 
 
 <style id="anzar-contact-dialog">
-.contact-primary{font:inherit;cursor:pointer}
+.contact-primary{font:inherit;cursor:pointer;border:1px solid var(--silver)}
+.contact-primary:focus-visible,.contact-dialog-close:focus-visible,.contact-option:focus-visible{outline:2px solid #e2e7e9;outline-offset:3px}
 .contact-dialog{width:min(490px,calc(100% - 30px));max-width:490px;max-height:min(82vh,650px);margin:auto;padding:0;color:var(--ink);background:#171a1d;border:1px solid #465057;box-shadow:0 24px 90px #000a}
 .contact-dialog::backdrop{background:rgba(5,7,8,.76);backdrop-filter:blur(7px)}
 .contact-dialog-inner{padding:25px}
