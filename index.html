@@ -259,6 +259,147 @@ p{text-wrap:pretty}
 @media(prefers-reduced-motion:reduce){.contact-option{transition:none}}
 </style>
 
+
+<style id="anzar-hero-signature">
+.hero{
+  position:relative;
+  isolation:isolate;
+  overflow:hidden;
+  padding-top:68px;
+  padding-bottom:64px;
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  z-index:-1;
+  width:min(980px,110vw);
+  height:560px;
+  left:50%;
+  top:-195px;
+  transform:translateX(-50%);
+  pointer-events:none;
+  background:
+    radial-gradient(ellipse at 50% 42%,rgba(201,211,216,.105) 0%,rgba(151,164,171,.055) 25%,rgba(16,18,20,0) 68%),
+    radial-gradient(ellipse at 50% 52%,rgba(111,126,136,.055),transparent 72%);
+  filter:blur(12px);
+}
+.hero-signature{
+  position:relative;
+  width:82px;
+  height:82px;
+  margin:0 auto 17px;
+  display:grid;
+  place-items:center;
+  isolation:isolate;
+}
+.hero-signature img{
+  position:relative;
+  z-index:2;
+  display:block;
+  width:51px;
+  height:51px;
+  object-fit:contain;
+  filter:drop-shadow(0 0 13px rgba(206,216,221,.14));
+  animation:anzar-mark-breathe 5.8s ease-in-out infinite;
+}
+.signature-orbit{
+  position:absolute;
+  inset:4px;
+  border:1px solid rgba(191,202,208,.23);
+  border-radius:50%;
+  pointer-events:none;
+}
+.signature-orbit-one{transform:scaleX(.72) rotate(-28deg);animation:anzar-orbit 17s linear infinite}
+.signature-orbit-two{inset:0;border-color:rgba(191,202,208,.12);transform:rotate(38deg) scaleY(.72);animation:anzar-orbit-reverse 23s linear infinite}
+.signature-spark{
+  position:absolute;
+  z-index:3;
+  width:5px;
+  height:5px;
+  top:9px;
+  right:14px;
+  border-radius:50%;
+  background:#e0e6e9;
+  box-shadow:0 0 10px 3px rgba(213,224,230,.23);
+  transform-origin:-25px 31px;
+  animation:anzar-spark 8s ease-in-out infinite;
+}
+.hero .eyebrow{font-size:9px;letter-spacing:.23em;color:#b9c2c7}
+.hero h1{
+  max-width:940px;
+  margin:19px auto 18px;
+  font-size:clamp(48px,7.2vw,86px);
+  line-height:1.015;
+  letter-spacing:-.058em;
+  font-weight:500;
+  text-wrap:balance;
+}
+.hero h1 em{
+  display:inline-block;
+  color:#c6cdd1;
+  font-family:Georgia,"Times New Roman",serif;
+  font-size:1.04em;
+  font-weight:400;
+  font-style:italic;
+  letter-spacing:-.065em;
+  text-shadow:0 0 42px rgba(199,211,218,.12);
+}
+.hero-copy{
+  max-width:690px;
+  margin:0 auto;
+  color:#bdc5c9;
+  font-size:14px;
+  line-height:1.85;
+  text-align:center;
+}
+.hero-actions{margin-top:25px;gap:11px}
+.hero-actions .btn{transition:transform .22s ease,background .22s ease,border-color .22s ease}
+.hero-actions .btn:hover{transform:translateY(-2px)}
+.hero-aside{
+  max-width:740px;
+  margin:35px auto 0;
+  padding:18px 25px;
+  border:0;
+  border-top:1px solid rgba(169,182,190,.22);
+  border-bottom:1px solid rgba(169,182,190,.12);
+  background:linear-gradient(90deg,transparent,rgba(211,220,224,.025),transparent);
+}
+.hero-aside strong{
+  font:400 20px/1.35 Georgia,"Times New Roman",serif;
+  color:#e2e6e8;
+  text-align:center;
+  margin-bottom:6px;
+}
+.hero-aside p{
+  max-width:640px;
+  margin:0 auto;
+  color:#929da3;
+  font-size:11px;
+  line-height:1.75;
+  text-align:center;
+}
+@keyframes anzar-orbit{from{rotate:0deg}to{rotate:360deg}}
+@keyframes anzar-orbit-reverse{from{rotate:360deg}to{rotate:0deg}}
+@keyframes anzar-mark-breathe{0%,100%{transform:scale(1);filter:drop-shadow(0 0 10px rgba(206,216,221,.11))}50%{transform:scale(1.035);filter:drop-shadow(0 0 17px rgba(206,216,221,.22))}}
+@keyframes anzar-spark{0%,100%{opacity:.5;transform:translate(0,0)}50%{opacity:1;transform:translate(-5px,4px)}}
+@media(max-width:650px){
+  .hero{padding-top:44px;padding-bottom:42px}
+  .hero-signature{width:70px;height:70px;margin-bottom:14px}
+  .hero-signature img{width:45px;height:45px}
+  .hero h1{font-size:clamp(42px,11vw,57px);line-height:1.045;margin:16px auto 14px;letter-spacing:-.06em}
+  .hero h1 em{font-size:1.02em}
+  .hero-copy{font-size:13px;line-height:1.78;padding:0 3px}
+  .hero-actions{margin-top:20px}
+  .hero-aside{margin-top:26px;padding:15px 12px}
+  .hero-aside strong{font-size:18px}
+  .hero-aside p{font-size:10px}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-signature img,.signature-orbit,.signature-spark{animation:none!important}
+  .hero-actions .btn{transition:none}
+}
+</style>
+
 </head>
 <body>
 <header><div class="wrap"><nav>
@@ -269,12 +410,13 @@ p{text-wrap:pretty}
 <main id="top">
 <section class="wrap hero">
 <div>
+<div class="hero-signature" aria-hidden="true"><span class="signature-orbit signature-orbit-one"></span><span class="signature-orbit signature-orbit-two"></span><span class="signature-spark"></span><img src="/anzar-logo.webp" alt=""></div>
 <div class="eyebrow">Studio digital indépendant · Algérie</div>
-<h1>Nous concevons<br><span>des solutions web</span><br>qui travaillent pour vous.</h1>
-<p class="hero-copy">ANZAR accompagne les entreprises et les commerçants dans la création de leur présence digitale : sites vitrines, boutiques e-commerce et outils de gestion adaptés à leur activité.</p>
-<div class="hero-actions"><a class="btn" href="#projets">Voir nos réalisations ↗</a><a class="btn ghost" href="#contact">Parler de votre projet</a></div>
+<h1>Votre site doit<br><em>faire avancer</em><br>votre activité.</h1>
+<p class="hero-copy">Nous créons des sites vitrines, des boutiques en ligne et des outils de gestion qui rendent votre activité plus claire, plus accessible et plus simple à piloter.</p>
+<div class="hero-actions"><a class="btn" href="#projets">Découvrir Anou Store ↗</a><a class="btn ghost" href="#contact">Parlons de votre projet</a></div>
 </div>
-<aside class="hero-aside"><strong>Du besoin métier à la mise en ligne.</strong><p>Conception d'interfaces, développement front-end, intégration de services et APIs, gestion des données et déploiement. Une approche pragmatique, avec une attention particulière portée à l'usage quotidien.</p></aside>
+<aside class="hero-aside"><strong>Pensé pour vos clients. Construit pour votre quotidien.</strong><p>Du design à l'intégration technique, chaque choix sert l'usage : trouver l'information, passer commande ou gérer votre activité.</p></aside>
 </section>
 
 <section class="section" id="expertises"><div class="wrap">
