@@ -23,6 +23,152 @@ footer{padding:25px 0;color:#808a8f;font-size:10px}.footer-inner{display:flex;ju
 @media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding:75px 0}.hero-aside{max-width:500px}.expertise{grid-template-columns:1fr 1fr}.expertise article:nth-child(2){border-right:0}.expertise article:nth-child(-n+2){border-bottom:1px solid var(--line)}.stack-layout{grid-template-columns:1fr;gap:28px}.project-feature{grid-template-columns:1fr}.project-image{min-height:300px}.project-image:after{background:linear-gradient(0deg,#171a1d 0%,transparent 40%)}}
 @media(max-width:650px){.wrap{width:calc(100% - 34px)}nav{height:68px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 24px;background:#15191b;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-cta{display:none}.menu{display:block}.brand .brand-mark{width:30px;height:30px}.hero{padding:60px 0}.hero h1{font-size:56px}.section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:16px}.expertise{grid-template-columns:1fr}.expertise article{border-right:0!important;border-bottom:1px solid var(--line)!important;min-height:auto}.expertise article:last-child{border-bottom:0!important}.stack-groups{grid-template-columns:1fr 1fr}.project-content{padding:28px 23px}.project-content h3{font-size:36px}.project-facts{grid-template-columns:1fr 1fr}.project-details{grid-template-columns:1fr}.method{grid-template-columns:1fr 1fr;gap:25px 18px}.contact-inner{display:block}.contact .btn{margin-top:12px}.footer-inner{align-items:flex-start;flex-direction:column}}
 @media(max-width:390px){.stack-groups,.method{grid-template-columns:1fr}.hero h1{font-size:48px}}
+
+/* ANZAR — harmonisation éditoriale et ergonomie */
+:root{--max:1080px}
+html{scroll-padding-top:82px}
+body{font-size:14px}
+p{ text-align:justify; text-justify:inter-word; hyphens:auto; text-wrap:pretty }
+h1,h2,h3,h4{ text-wrap:balance }
+section[id]{scroll-margin-top:84px}
+nav{height:68px}
+.navlinks{gap:23px}
+.navlinks a,.nav-cta,.menu,.btn,.contact-primary{min-height:44px}
+.navlinks a{display:flex;align-items:center}
+.nav-cta{display:inline-flex;align-items:center}
+.hero{display:block;text-align:center;padding:70px 0 58px}
+.hero>div:first-child{width:100%;max-width:920px;margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;justify-content:center}
+h1{font-size:clamp(44px,6.6vw,76px);max-width:900px;margin:19px auto 16px;line-height:1.04}
+.hero-copy{max-width:690px;margin:0 auto;font-size:14px;line-height:1.8;text-align:justify}
+.hero-actions{justify-content:center;margin-top:23px}
+.hero-aside{max-width:700px;margin:32px auto 0;padding:20px 26px;border:1px solid var(--line);border-left:1px solid var(--line);background:linear-gradient(135deg,rgba(255,255,255,.025),rgba(255,255,255,0))}
+.hero-aside strong{font-size:21px;text-align:center}
+.hero-aside p{max-width:610px;margin:0 auto;text-align:justify}
+.section{padding:62px 0}
+.section-head{display:block;text-align:center;max-width:790px;margin:0 auto 27px}
+.section-head h2,.stack-intro h2{font-family:Georgia,serif;font-size:clamp(32px,4.2vw,48px);line-height:1.12;letter-spacing:-.035em;text-align:center;margin:9px 0 0}
+.section-head p{max-width:650px;margin:13px auto 0;text-align:justify}
+.label{text-align:center}
+.expertise article{min-height:176px;padding:20px 19px}
+.expertise h3{font-size:17px;margin:16px 0 8px;text-align:center}
+.expertise p{font-size:11px;line-height:1.72}
+.stack-layout{grid-template-columns:1fr;gap:22px}
+.stack-intro{text-align:center;max-width:690px;margin:0 auto}
+.stack-intro h2{margin:9px 0 10px}
+.stack-intro p{max-width:610px;margin:0 auto;text-align:justify}
+.stack-groups{max-width:880px;width:100%;margin:0 auto;gap:10px}
+.stack-group{padding:17px}
+.stack-group h3{text-align:center;margin-bottom:11px}
+.chips{justify-content:center}
+.project-feature{grid-template-columns:.95fr 1.05fr}
+.project-image{min-height:460px}
+.store-preview{height:460px}
+.image-caption{left:0;right:0;bottom:0;width:100%;padding:12px 15px;text-align:center;background:linear-gradient(transparent,rgba(0,0,0,.88))}
+.project-content{padding:30px 32px}
+.project-meta{text-align:center}
+.project-content h3{font-size:39px;text-align:center;margin:10px 0 13px}
+.project-content>p{text-align:justify;font-size:12px;line-height:1.8}
+.project-facts{gap:12px;margin:15px 0 20px}
+.fact{padding-top:8px}
+.project-actions{justify-content:center}
+.project-details{margin-top:12px}
+.detail{padding:19px}
+.detail h4{text-align:center;margin-bottom:8px}
+.detail p{text-align:justify}
+.method{gap:18px}
+.method article{padding-top:12px}
+.method h3{text-align:center;margin:12px 0 7px;font-size:16px}
+.method p{text-align:justify}
+.contact{padding:66px 0 62px}
+.contact-layout{gap:42px}
+.contact-intro{text-align:center}
+.contact h2{max-width:600px;margin:12px auto 14px;font-size:clamp(39px,5vw,58px)}
+.contact-intro>p{max-width:510px;margin:0 auto;text-align:justify;font-size:13px;line-height:1.8}
+.contact-primary{margin:18px auto 23px;padding:12px 17px}
+.contact-links{max-width:420px;margin:0 auto}
+.contact-mail{text-align:center}
+.contact-form{padding:23px;gap:14px}
+.contact-form-heading{text-align:center}
+.contact-form-heading strong{font-size:23px}
+.contact-form input,.contact-form select,.contact-form textarea{min-height:46px;border-radius:2px}
+.contact-form textarea{min-height:112px}
+.contact-form button{min-height:46px}
+.float-contact{width:44px;height:44px;right:20px;bottom:20px}
+footer{padding:20px 0}
+.footer-inner{gap:14px}
+:focus-visible{outline:2px solid #d5dcdf;outline-offset:3px}
+@media(max-width:850px){
+  .hero{padding:58px 0 48px}
+  .hero-aside{margin-top:26px}
+  .project-feature{grid-template-columns:1fr}
+  .project-image{min-height:360px}
+  .store-preview{height:360px}
+  .project-content{padding:28px 30px}
+}
+@media(max-width:650px){
+  html{scroll-padding-top:72px}
+  nav{height:64px}
+  .navlinks{top:64px;padding:14px 20px;gap:5px}
+  .navlinks a{padding:8px 0;min-height:42px}
+  .menu{width:44px;height:44px;display:grid;place-items:center}
+  .wrap{width:calc(100% - 32px)}
+  .hero{padding:48px 0 42px}
+  h1{font-size:clamp(39px,10.8vw,53px);line-height:1.06;margin:16px auto 14px}
+  .hero-copy{font-size:13px;line-height:1.75}
+  .hero-actions{gap:9px;margin-top:19px}
+  .btn{min-height:44px;padding:11px 13px;font-size:10px;gap:10px}
+  .hero-aside{margin-top:22px;padding:17px 17px}
+  .hero-aside strong{font-size:19px}
+  .hero-aside p{font-size:11px;line-height:1.75}
+  .section{padding:48px 0}
+  .section-head{margin-bottom:22px}
+  .section-head h2,.stack-intro h2{font-size:clamp(30px,8vw,39px)}
+  .section-head p{font-size:12px;line-height:1.75;margin-top:11px}
+  .expertise article{padding:17px 16px}
+  .expertise h3{margin:11px 0 6px}
+  .expertise p{font-size:11px}
+  .stack-layout{gap:19px}
+  .stack-intro p{font-size:12px}
+  .stack-groups{gap:8px}
+  .stack-group{padding:14px 11px}
+  .chip{font-size:9px;padding:5px 7px}
+  .project-image{min-height:320px}
+  .store-preview{height:320px}
+  .project-content{padding:24px 20px}
+  .project-content h3{font-size:35px}
+  .project-content>p{font-size:12px}
+  .project-facts{gap:10px;margin:13px 0 17px}
+  .project-details{grid-template-columns:1fr}
+  .detail{padding:16px 18px}
+  .method{gap:18px 15px}
+  .method h3{font-size:15px}
+  .method p{font-size:11px}
+  .contact{padding:50px 0 46px}
+  .contact-layout{gap:25px}
+  .contact h2{font-size:clamp(37px,10vw,48px);margin:10px auto 12px}
+  .contact-intro>p{font-size:12px}
+  .contact-primary{margin:16px auto 19px}
+  .contact-form{grid-template-columns:1fr;padding:18px 15px;gap:12px}
+  .contact-form .wide,.contact-form-heading{grid-column:auto}
+  .contact-form-heading strong{font-size:21px}
+  .contact-form input,.contact-form select,.contact-form textarea{font-size:16px;padding:12px}
+  .contact-form textarea{min-height:104px}
+  .contact-form-note{font-size:10px!important}
+  .float-contact{right:13px;bottom:13px;width:42px;height:42px}
+  footer{padding:18px 0}
+}
+@media(max-width:390px){
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .hero-actions .btn{justify-content:center}
+  .stack-groups,.method{grid-template-columns:1fr}
+  .project-facts{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
+}
+
 </style>
 </head>
 <body>
