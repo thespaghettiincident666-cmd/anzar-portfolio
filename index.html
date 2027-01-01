@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111315">
+<title>ANZAR — Studio digital indépendant</title>
+<meta name="description" content="ANZAR conçoit et développe des sites web, boutiques e-commerce et outils digitaux pour les entreprises et les commerces.">
+<style>
+:root{--bg:#101214;--surface:#171a1d;--surface2:#1d2226;--ink:#f2f3f2;--muted:#a7afb3;--dim:#737e84;--line:#30373b;--silver:#cbd1d4;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
+header{border-bottom:1px solid var(--line);position:sticky;top:0;background:#101214ed;backdrop-filter:blur(14px);z-index:20}
+nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:700;letter-spacing:.24em;font-size:15px}.brand-mark{width:34px;height:34px;display:inline-grid;place-items:center;border:1px solid #9ca7ad;border-radius:50%;color:#d5dadd;font-size:22px;font-weight:400;letter-spacing:0}.navlinks{display:flex;gap:27px;color:#b9c0c3;font-size:12px}.navlinks a:hover{color:#fff}.nav-cta{border:1px solid #737e84;padding:10px 15px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.menu{display:none;background:none;color:white;border:0;font-size:24px}
+.hero{padding:100px 0 90px;display:grid;grid-template-columns:1.2fr .8fr;gap:70px;align-items:end}.eyebrow,.label{color:#aeb7bb;font-size:10px;letter-spacing:.2em;text-transform:uppercase}.eyebrow:before{content:"";display:inline-block;width:25px;height:1px;background:#aeb7bb;vertical-align:middle;margin-right:11px}
+h1,h2,h3,p{margin-top:0}h1{font-size:clamp(50px,7vw,84px);line-height:1.03;letter-spacing:-.06em;font-weight:500;margin:25px 0 22px;max-width:750px}h1 span{color:#aeb8bd}.hero-copy{font-size:16px;line-height:1.8;color:#b5bdc0;max-width:610px}.hero-aside{border-left:1px solid var(--line);padding:8px 0 8px 27px}.hero-aside strong{display:block;font:400 24px Georgia;margin-bottom:12px}.hero-aside p{font-size:12px;color:var(--muted);line-height:1.8;margin-bottom:0}.hero-actions{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}.btn{display:inline-flex;align-items:center;gap:18px;padding:13px 17px;background:var(--silver);color:#101214;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--silver)}.btn.ghost{background:transparent;color:#e5e8e9;border-color:#596267}.btn:hover{filter:brightness(1.12)}
+.section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:34px}.section-head h2{font-size:clamp(34px,4.5vw,54px);line-height:1.1;letter-spacing:-.045em;font-weight:500;margin:10px 0 0}.section-head p{max-width:420px;color:var(--muted);font-size:13px;line-height:1.85;margin:0}
+.expertise{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--line)}.expertise article{padding:24px 21px;min-height:205px;border-right:1px solid var(--line)}.expertise article:last-child{border:0}.num{font-size:10px;color:#aeb7bb;letter-spacing:.12em}.expertise h3{font-size:18px;font-weight:500;margin:24px 0 9px}.expertise p{font-size:11px;color:var(--muted);line-height:1.8;margin:0}
+.stack-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:70px}.stack-intro h2{font-size:43px;line-height:1.1;font-weight:500;letter-spacing:-.04em;margin:12px 0}.stack-intro p{font-size:13px;color:var(--muted);line-height:1.85}.stack-groups{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stack-group{background:var(--surface);border:1px solid var(--line);padding:20px}.stack-group h3{font-size:12px;letter-spacing:.06em;font-weight:600;margin-bottom:14px}.chips{display:flex;gap:7px;flex-wrap:wrap}.chip{font-size:10px;color:#c6cdd0;border:1px solid #414a4f;padding:5px 8px}
+.project-feature{border:1px solid var(--line);background:var(--surface);display:grid;grid-template-columns:1fr 1fr;overflow:hidden}.project-image{min-height:390px;position:relative;background:radial-gradient(ellipse at 50% 45%,#625744 0,#292720 32%,#121516 75%);display:flex;align-items:center;justify-content:center}.project-image:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 65%,#171a1d 100%)}.bottle{width:100px;height:205px;border:1px solid #c6b99f;border-radius:14px 14px 20px 20px;position:relative;background:linear-gradient(90deg,#514737,#b6a17c 35%,#514737 70%,#29251f);box-shadow:0 25px 80px #0009}.bottle:before{content:"";position:absolute;top:-32px;left:32px;width:36px;height:32px;background:#a48d68;border-radius:4px 4px 0 0}.bottle:after{content:"ANOU STORE";position:absolute;top:88px;left:0;right:0;text-align:center;font:9px Georgia;letter-spacing:.12em;color:#f2e7d2}.image-caption{position:absolute;bottom:20px;left:22px;font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#d0d5d7;z-index:2}.project-content{padding:42px 40px;display:flex;flex-direction:column;justify-content:center}.project-meta{font-size:10px;color:#aeb7bb;letter-spacing:.16em;text-transform:uppercase}.project-content h3{font:400 42px Georgia;margin:12px 0}.project-content>p{font-size:13px;line-height:1.85;color:#b1b9bc}.project-facts{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:18px 0 24px}.fact{border-top:1px solid var(--line);padding-top:10px}.fact b{display:block;font-size:11px;font-weight:600}.fact span{font-size:10px;color:var(--muted)}.project-actions{display:flex;gap:10px;flex-wrap:wrap}.project-details{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:16px}.detail{background:var(--bg);padding:22px}.detail h4{font-size:13px;margin:0 0 9px;font-weight:600}.detail p{font-size:11px;color:var(--muted);line-height:1.8;margin:0}
+.method{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}.method article{border-top:1px solid #667178;padding-top:14px}.method b{font:italic 15px Georgia;color:#c4ccd0}.method h3{font-size:18px;font-weight:500;margin:15px 0 7px}.method p{font-size:11px;color:var(--muted);line-height:1.8;margin:0}
+.contact{background:#d7dcde;color:#171a1c;padding:72px 0}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:35px}.contact .label{color:#596267}.contact h2{font-size:clamp(35px,5vw,57px);line-height:1.1;letter-spacing:-.04em;font-weight:500;margin:12px 0}.contact p{color:#50595e;font-size:13px}.contact .btn{background:#171a1c;color:#f2f3f2;border-color:#171a1c}
+footer{padding:25px 0;color:#808a8f;font-size:10px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{display:flex;align-items:center;gap:8px;color:#e1e5e7;letter-spacing:.2em;font-weight:700}.footer-brand .brand-mark{width:25px;height:25px;font-size:16px}
+@media(max-width:850px){.hero{grid-template-columns:1fr;gap:35px;padding:75px 0}.hero-aside{max-width:500px}.expertise{grid-template-columns:1fr 1fr}.expertise article:nth-child(2){border-right:0}.expertise article:nth-child(-n+2){border-bottom:1px solid var(--line)}.stack-layout{grid-template-columns:1fr;gap:28px}.project-feature{grid-template-columns:1fr}.project-image{min-height:300px}.project-image:after{background:linear-gradient(0deg,#171a1d 0%,transparent 40%)}}
+@media(max-width:650px){.wrap{width:calc(100% - 34px)}nav{height:68px}.navlinks{display:none;position:absolute;top:68px;left:0;right:0;padding:20px 24px;background:#15191b;flex-direction:column;gap:18px;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.nav-cta{display:none}.menu{display:block}.brand .brand-mark{width:30px;height:30px}.hero{padding:60px 0}.hero h1{font-size:56px}.section{padding:65px 0}.section-head{display:block}.section-head p{margin-top:16px}.expertise{grid-template-columns:1fr}.expertise article{border-right:0!important;border-bottom:1px solid var(--line)!important;min-height:auto}.expertise article:last-child{border-bottom:0!important}.stack-groups{grid-template-columns:1fr 1fr}.project-content{padding:28px 23px}.project-content h3{font-size:36px}.project-facts{grid-template-columns:1fr 1fr}.project-details{grid-template-columns:1fr}.method{grid-template-columns:1fr 1fr;gap:25px 18px}.contact-inner{display:block}.contact .btn{margin-top:12px}.footer-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:390px){.stack-groups,.method{grid-template-columns:1fr}.hero h1{font-size:48px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">ⵣ</span>ANZAR</a>
+<div class="navlinks" id="navlinks"><a href="#expertises">Expertises</a><a href="#stack">Technologies</a><a href="#projets">Réalisations</a><a href="#methode">Méthode</a><a href="#contact">Contact</a></div>
+<a class="nav-cta" href="#contact">Démarrer un projet ↗</a><button class="menu" id="menu" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+</nav></div></header>
+<main id="top">
+<section class="wrap hero">
+<div>
+<div class="eyebrow">Studio digital indépendant · Kabylie, Algérie</div>
+<h1>Nous concevons<br><span>des solutions web</span><br>qui travaillent pour vous.</h1>
+<p class="hero-copy">ANZAR accompagne les entreprises et les commerçants dans la création de leur présence digitale : sites vitrines, boutiques e-commerce et outils de gestion adaptés à leur activité.</p>
+<div class="hero-actions"><a class="btn" href="#projets">Voir nos réalisations ↗</a><a class="btn ghost" href="#contact">Parler de votre projet</a></div>
+</div>
+<aside class="hero-aside"><strong>Du besoin métier à la mise en ligne.</strong><p>Conception d'interfaces, développement front-end, intégration de services et APIs, gestion des données et déploiement. Une approche pragmatique, avec une attention particulière portée à l'usage quotidien.</p></aside>
+</section>
+
+<section class="section" id="expertises"><div class="wrap">
+<div class="section-head"><div><div class="label">01 / Domaines d'intervention</div><h2>Une expertise orientée<br>projets concrets.</h2></div><p>Nous réunissons conception, développement et intégration technique pour livrer des outils utiles, maintenables et adaptés aux réalités du terrain.</p></div>
+<div class="expertise">
+<article><span class="num">01 — WEB</span><h3>Développement web</h3><p>Sites vitrines et applications web responsive, interfaces soignées, composants interactifs et intégration front-end.</p></article>
+<article><span class="num">02 — COMMERCE</span><h3>E-commerce</h3><p>Catalogues, fiches produits, recherche, panier, commandes, disponibilité des stocks et expérience d'achat mobile.</p></article>
+<article><span class="num">03 — BACK-OFFICE</span><h3>Outils de gestion</h3><p>Espaces d'administration, gestion des produits et commandes, authentification et opérations sur les données.</p></article>
+<article><span class="num">04 — CONNECTIVITÉ</span><h3>API & intégrations</h3><p>Connexion à des APIs REST, services tiers, échanges de données, notifications et automatisation de tâches.</p></article>
+</div>
+</div></section>
+
+<section class="section" id="stack"><div class="wrap stack-layout">
+<div class="stack-intro"><div class="label">02 / Environnement technique</div><h2>Les outils derrière<br>les expériences.</h2><p>Une sélection de technologies utilisées dans nos projets pour construire, connecter, déployer et faire évoluer des solutions web.</p></div>
+<div class="stack-groups">
+<div class="stack-group"><h3>Frontend & interface</h3><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">JavaScript</span><span class="chip">Responsive UI</span></div></div>
+<div class="stack-group"><h3>Données & backend managé</h3><div class="chips"><span class="chip">Supabase</span><span class="chip">PostgreSQL</span><span class="chip">Supabase Auth</span><span class="chip">Storage</span></div></div>
+<div class="stack-group"><h3>API & intégrations</h3><div class="chips"><span class="chip">REST API</span><span class="chip">Supabase APIs</span><span class="chip">Telegram Bot API</span></div></div>
+<div class="stack-group"><h3>Versioning & déploiement</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">GitHub Actions</span><span class="chip">Render</span></div></div>
+</div>
+</div></section>
+
+<section class="section" id="projets"><div class="wrap">
+<div class="section-head"><div><div class="label">03 / Réalisations</div><h2>Du travail livré.<br>Des besoins réels.</h2></div><p>Chaque réalisation est présentée avec son contexte, les fonctionnalités développées et les choix techniques mobilisés.</p></div>
+<article class="project-feature">
+<div class="project-image"><div class="bottle"></div><div class="image-caption">Projet client · E-commerce · Algérie</div></div>
+<div class="project-content">
+<div class="project-meta">Réalisation 001 / Boutique en ligne</div>
+<h3>Anou Store</h3>
+<p>Conception et développement d'une boutique e-commerce spécialisée dans la parfumerie. Une plateforme qui associe une vitrine destinée aux clients à un espace d'administration pour les opérations du commerçant.</p>
+<div class="project-facts">
+<div class="fact"><b>Front-office</b><span>Catalogue, recherche, fiches produits, panier</span></div>
+<div class="fact"><b>Back-office</b><span>Produits, stocks, commandes, fidélité</span></div>
+<div class="fact"><b>Intégrations</b><span>Supabase, Telegram Bot API</span></div>
+<div class="fact"><b>Déploiement</b><span>GitHub · Render</span></div>
+</div>
+<div class="project-actions"><a class="btn" href="https://anoustore.onrender.com/" target="_blank" rel="noopener">Visiter le site en ligne ↗</a><a class="btn ghost" href="#anou-details">Détails techniques</a></div>
+</div>
+</article>
+<div class="project-details" id="anou-details">
+<div class="detail"><h4>Expérience d'achat</h4><p>Catalogue organisé, recherche et filtres, fiches produits enrichies, favoris liés au compte, panier, parcours de commande en plusieurs étapes et affichage des ruptures de stock.</p></div>
+<div class="detail"><h4>Gestion commerçant</h4><p>Interface d'administration pour les produits, prix, stocks, visuels, commandes, comptes clients, contenus de vitrine et gestion distincte des parfums et des brumes.</p></div>
+<div class="detail"><h4>Services & automatisation</h4><p>Authentification et données via Supabase, stockage des médias, notifications de commandes via Telegram Bot API et workflows GitHub Actions pour le traitement d'images.</p></div>
+</div>
+</div></section>
+
+<section class="section" id="methode"><div class="wrap">
+<div class="section-head"><div><div class="label">04 / Méthode de travail</div><h2>Un processus clair,<br>du cadrage à la livraison.</h2></div><p>Un échange direct, des étapes compréhensibles et une validation progressive avant la mise en production.</p></div>
+<div class="method">
+<article><b>01</b><h3>Comprendre</h3><p>Identifier votre activité, vos utilisateurs, vos objectifs et les fonctionnalités nécessaires.</p></article>
+<article><b>02</b><h3>Structurer</h3><p>Définir l'arborescence, les parcours, les contenus et les choix techniques adaptés.</p></article>
+<article><b>03</b><h3>Développer</h3><p>Construire l'interface, intégrer les données et services, puis tester les usages.</p></article>
+<article><b>04</b><h3>Déployer</h3><p>Mettre en ligne, vérifier le fonctionnement et accompagner la prise en main.</p></article>
+</div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap contact-inner"><div><div class="label">05 / Contact</div><h2>Parlons de votre prochain projet.</h2><p>Vous avez une idée, un commerce à digitaliser ou un site à faire évoluer ? Échangeons.</p></div><a class="btn" href="mailto:contact@anzar.studio?subject=Projet%20web%20ANZAR">Contacter ANZAR ↗</a></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span class="footer-brand"><span class="brand-mark" aria-hidden="true">ⵣ</span>ANZAR</span><span>Studio digital indépendant · Kabylie, Algérie</span><span>© <span id="year"></span> ANZAR</span></div></footer>
+<script>
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰';});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
+document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
