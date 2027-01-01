@@ -400,6 +400,153 @@ p{text-wrap:pretty}
 }
 </style>
 
+
+<style id="anzar-anou-case-study">
+.case-study{padding-top:66px;padding-bottom:76px;overflow:hidden}
+.case-topline{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.case-topline .label{margin:0}
+.case-index{display:flex;align-items:center;gap:9px;color:#879197;font-size:9px;letter-spacing:.17em}
+.case-index i,.case-deploy-strip i{width:3px;height:3px;border-radius:50%;background:#aeb7bb;display:inline-block}
+.case-heading{text-align:center;max-width:870px;margin:55px auto 42px}
+.case-overline,.case-small-label{font-size:9px;letter-spacing:.23em;color:#b6a17c}
+.case-heading h2{font:400 clamp(42px,6vw,68px)/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.04em;margin:15px 0 17px}
+.case-heading h2 em,.case-admin-intro h3 em,.case-closing h3 em{font-style:italic;color:#c8b28c}
+.case-lead{max-width:700px;margin:0 auto;color:#adb6ba;font-size:14px;line-height:1.85;text-align:center}
+.case-tags{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:22px}
+.case-tags span{padding:7px 10px;border:1px solid #343b3f;color:#c0c7ca;font-size:9px;letter-spacing:.08em}
+.case-main-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(260px,.75fr);gap:17px;align-items:stretch}
+.case-browser{min-width:0;overflow:hidden;background:#111416;border:1px solid #3a4145}
+.case-browser-bar{height:43px;display:grid;grid-template-columns:1fr minmax(0,1.8fr) 1fr;align-items:center;gap:12px;padding:0 13px;border-bottom:1px solid #30373b;background:#171a1d}
+.case-browser-dots{display:flex;gap:5px}
+.case-browser-dots i{width:7px;height:7px;border-radius:50%;background:#646e73}
+.case-browser-url{text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#aeb7bb;font-size:9px;letter-spacing:.06em}
+.case-browser-bar>a{justify-self:end;color:#ded4c2;font-size:9px}
+.case-browser-view{height:515px;background:#0c0d0e;overflow:hidden}
+.case-browser-view iframe{width:100%;height:100%;display:block;border:0;background:#0c0d0e}
+.case-browser-caption{display:flex;justify-content:space-between;gap:10px;padding:9px 13px;background:#171a1d;color:#8e999e;font-size:8px;letter-spacing:.12em;text-transform:uppercase}
+.case-browser-caption span:first-child{color:#c8b28c}
+.case-summary{padding:25px 23px;background:linear-gradient(155deg,#1d2022,#121416 80%);border:1px solid #393d3e;display:flex;flex-direction:column}
+.case-summary-top{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.case-small-label{font-size:8px}
+.case-status{display:inline-flex;align-items:center;gap:6px;color:#aeb8af;font-size:8px;letter-spacing:.12em}
+.case-status i{width:5px;height:5px;background:#9aaf9c;border-radius:50%;box-shadow:0 0 8px #9aaf9c80}
+.case-summary h3{font:400 35px Georgia,serif;margin:22px 0 9px}
+.case-summary-copy{color:#aab3b7;font-size:12px;line-height:1.8;text-align:left;margin-bottom:22px}
+.case-summary-line{display:flex;flex-direction:column;gap:4px;padding:11px 0;border-top:1px solid #333a3e}
+.case-summary-line span{color:#818d93;font-size:8px;letter-spacing:.14em;text-transform:uppercase}
+.case-summary-line b{color:#e2e5e5;font-size:11px;font-weight:500}
+.case-visit-link{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:19px;color:#dbc9a7;font-size:11px}
+.case-mobile-row{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center;margin:78px 0 75px;padding:45px 6%;background:radial-gradient(ellipse at 74% 50%,rgba(177,147,101,.12),transparent 48%),#151719;border:1px solid #30373b}
+.case-mobile-copy{max-width:450px}
+.case-mobile-copy h3,.case-section-heading h3{font:400 clamp(31px,4vw,43px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:12px 0}
+.case-mobile-copy>p,.case-section-heading>p{color:#aab3b7;font-size:12px;line-height:1.85;max-width:480px;text-align:left}
+.case-tick-list{list-style:none;margin:20px 0 22px;padding:0;display:grid;gap:10px}
+.case-tick-list li{position:relative;padding-left:20px;color:#d1d7d9;font-size:11px}
+.case-tick-list li:before{content:"";position:absolute;left:0;top:7px;width:7px;height:4px;border-left:1px solid #cbb58f;border-bottom:1px solid #cbb58f;transform:rotate(-45deg)}
+.case-text-link{color:#d6c4a1;font-size:10px;letter-spacing:.08em;border-bottom:1px solid #75664b;padding-bottom:5px}
+.case-phone-stage{display:flex;flex-direction:column;align-items:center;justify-content:center}
+.case-phone{width:min(100%,310px);height:610px;padding:8px;border:1px solid #747b7e;border-radius:35px;background:#090a0b;box-shadow:0 28px 60px #0008,0 0 0 5px rgba(255,255,255,.025);position:relative}
+.case-phone:before{content:"";position:absolute;inset:4px;border:1px solid rgba(255,255,255,.07);border-radius:31px;pointer-events:none;z-index:3}
+.case-phone-camera{position:absolute;z-index:4;top:13px;left:50%;transform:translateX(-50%);width:74px;height:14px;background:#08090a;border-radius:10px}
+.case-phone-screen{height:100%;overflow:hidden;border-radius:27px;background:#111}
+.case-phone-screen iframe{width:100%;height:100%;display:block;border:0;background:#111}
+.case-phone-caption{margin-top:14px;color:#89949a;font-size:8px;letter-spacing:.14em;text-align:center}
+.case-capabilities{padding:61px 0 65px;border-top:1px solid #343b3f;border-bottom:1px solid #343b3f}
+.case-section-heading{text-align:center;max-width:730px;margin:0 auto 30px}
+.case-section-heading>p{max-width:620px;margin:0 auto;text-align:center}
+.case-capability-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#394044;border:1px solid #394044}
+.case-capability-grid article{display:flex;gap:14px;padding:20px 17px;background:#141719;min-height:165px}
+.case-capability-no{color:#b7a17a;font:italic 14px Georgia,serif;flex:0 0 auto}
+.case-capability-grid h4{font:400 18px Georgia,serif;margin:0 0 8px}
+.case-capability-grid p{color:#9ca7ac;font-size:10px;line-height:1.8;text-align:left;margin:0}
+.case-admin{display:grid;grid-template-columns:.85fr 1.15fr;gap:46px;padding:70px 0;border-bottom:1px solid #343b3f;align-items:start}
+.case-admin-intro h3{font:400 clamp(31px,4vw,43px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:13px 0}
+.case-admin-intro>p{max-width:380px;color:#a6b0b4;font-size:11px;line-height:1.85;text-align:left}
+.case-admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.case-admin-grid article{background:#171a1d;border:1px solid #363d41;padding:18px 17px;min-height:138px}
+.case-admin-grid article>span{color:#b9a47f;font-size:8px;letter-spacing:.15em}
+.case-admin-grid h4{font:400 17px Georgia,serif;margin:12px 0 6px}
+.case-admin-grid p{color:#9da8ad;font-size:10px;line-height:1.75;text-align:left;margin:0}
+.case-private-note{grid-column:2;display:flex;align-items:center;gap:9px;color:#89949a;font-size:9px;line-height:1.6}
+.case-lock{width:20px;height:20px;display:grid;place-items:center;border:1px solid #4b5357;border-radius:50%;color:#d0bd99}
+.case-architecture{padding:68px 0 62px;border-bottom:1px solid #343b3f}
+.case-architecture-grid{display:grid;grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr) 24px minmax(0,1fr);align-items:center;gap:9px}
+.case-arch-node{position:relative;min-height:225px;padding:22px 18px;background:linear-gradient(150deg,#1c2022,#141719);border:1px solid #3b4245}
+.case-arch-step{position:absolute;top:16px;right:16px;color:#8b969c;font:italic 14px Georgia,serif}
+.case-arch-kicker{color:#bba77f;font-size:8px;letter-spacing:.17em}
+.case-arch-node h4{font:400 23px Georgia,serif;margin:17px 0 5px}
+.case-arch-node>p{color:#d0d6d8;font-size:10px;margin:0 0 15px;text-align:left}
+.case-arch-node ul{list-style:none;padding:12px 0 0;margin:0;border-top:1px solid #343c40;display:grid;gap:7px}
+.case-arch-node li{color:#9da8ad;font-size:9px}
+.case-arch-connector{color:#c3b08b;font-size:18px;text-align:center}
+.case-deploy-strip{display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap;margin-top:22px;padding:15px 16px;border:1px solid #363d41;background:#121517}
+.case-deploy-strip span{color:#839097;font-size:8px;letter-spacing:.14em}
+.case-deploy-strip b{color:#e1e5e6;font-size:9px;font-weight:500;letter-spacing:.04em;margin-left:5px}
+.case-closing{display:flex;justify-content:space-between;align-items:center;gap:25px;padding-top:48px}
+.case-closing h3{font:400 clamp(26px,3vw,36px)/1.16 Georgia,serif;margin:10px 0 0}
+.case-closing .btn{white-space:nowrap}
+@media(max-width:950px){
+ .case-main-grid{grid-template-columns:1fr}
+ .case-summary{display:grid;grid-template-columns:1fr 1fr;column-gap:22px;align-items:start}
+ .case-summary-top,.case-summary h3,.case-summary-copy,.case-visit-link{grid-column:1/-1}
+ .case-summary h3{margin:14px 0 5px}
+ .case-summary-copy{margin-bottom:10px}
+ .case-summary-line{min-width:0}
+ .case-visit-link{margin-top:6px}
+ .case-capability-grid{grid-template-columns:1fr 1fr}
+ .case-admin{grid-template-columns:1fr;gap:25px}
+ .case-admin-intro>p{max-width:600px}
+ .case-private-note{grid-column:1}
+}
+@media(max-width:650px){
+ .case-study{padding-top:49px;padding-bottom:54px}
+ .case-topline{align-items:flex-start}
+ .case-index{font-size:8px;gap:6px}
+ .case-heading{margin:37px auto 27px}
+ .case-heading h2{font-size:clamp(37px,10vw,49px)}
+ .case-lead{font-size:12px;line-height:1.8;padding:0 2px}
+ .case-tags{gap:6px;margin-top:17px}
+ .case-tags span{font-size:8px;padding:6px 8px}
+ .case-browser-bar{height:38px;padding:0 10px;grid-template-columns:34px minmax(0,1fr) 42px}
+ .case-browser-view{height:390px}
+ .case-browser-caption{font-size:7px}
+ .case-summary{padding:20px 18px}
+ .case-summary h3{font-size:30px}
+ .case-mobile-row{grid-template-columns:1fr;gap:26px;margin:46px 0;padding:30px 20px}
+ .case-mobile-copy h3{font-size:36px}
+ .case-phone{height:600px;width:min(100%,295px)}
+ .case-capabilities{padding:46px 0}
+ .case-section-heading{margin-bottom:22px}
+ .case-section-heading h3{font-size:32px}
+ .case-capability-grid{grid-template-columns:1fr 1fr}
+ .case-capability-grid article{padding:16px 13px;min-height:155px;gap:10px}
+ .case-capability-grid h4{font-size:16px}
+ .case-capability-grid p{font-size:9px}
+ .case-admin{padding:48px 0;gap:20px}
+ .case-admin-grid{gap:8px}
+ .case-admin-grid article{padding:15px 13px;min-height:145px}
+ .case-admin-grid h4{font-size:15px}
+ .case-admin-grid p{font-size:9px}
+ .case-private-note{font-size:8px}
+ .case-architecture{padding:48px 0}
+ .case-architecture-grid{grid-template-columns:1fr;gap:7px}
+ .case-arch-node{min-height:0;padding:18px}
+ .case-arch-node h4{margin:12px 0 5px}
+ .case-arch-connector{transform:rotate(90deg);line-height:1;height:18px}
+ .case-deploy-strip{gap:9px;padding:12px 8px}
+ .case-deploy-strip span{font-size:7px}
+ .case-deploy-strip b{font-size:8px}
+ .case-closing{align-items:flex-start;flex-direction:column;padding-top:34px}
+ .case-closing h3{font-size:29px}
+}
+@media(max-width:390px){
+ .case-index{letter-spacing:.09em}
+ .case-capability-grid,.case-admin-grid{grid-template-columns:1fr}
+ .case-capability-grid article{min-height:0}
+ .case-admin-grid article{min-height:0}
+}
+</style>
+
 </head>
 <body>
 <header><div class="wrap"><nav>
@@ -439,29 +586,128 @@ p{text-wrap:pretty}
 </div>
 </div></section>
 
-<section class="section" id="projets"><div class="wrap">
-<div class="section-head"><div><div class="label">03 / Réalisations</div><h2>Du travail livré.<br>Des besoins réels.</h2></div><p>Chaque réalisation est présentée avec son contexte, les fonctionnalités développées et les choix techniques mobilisés.</p></div>
-<article class="project-feature">
-<div class="project-image"><div class="store-preview"><iframe src="https://anoustore.onrender.com/" title="Aperçu en direct de la boutique Anou Store" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div><div class="image-caption">Site réel · aperçu intégré en direct</div></div>
-<div class="project-content">
-<div class="project-meta">Réalisation 001 / Boutique en ligne</div>
-<h3>Anou Store</h3>
-<p>Conception et développement d'une véritable boutique en ligne dédiée aux parfums et aux brumes. Anou Store réunit une expérience de découverte soignée côté client et un back-office métier conçu pour gérer le catalogue, les commandes et la relation client au quotidien.</p>
-<div class="project-facts">
-<div class="fact"><b>Expérience client</b><span>Catalogue, recherche, filtres, fiches, favoris</span></div>
-<div class="fact"><b>Commerce & gestion</b><span>Panier, commande en 3 étapes, stocks, fidélité</span></div>
-<div class="fact"><b>Services connectés</b><span>Supabase Auth, PostgreSQL, Telegram Bot API</span></div>
-<div class="fact"><b>Livraison & médias</b><span>GitHub, Render, optimisation d'images</span></div>
+<section class="section case-study" id="projets">
+<div class="wrap">
+  <div class="case-topline">
+    <span class="label">03 / Étude de cas</span>
+    <span class="case-index">PROJET 001 <i></i> E-COMMERCE</span>
+  </div>
+  <div class="case-heading">
+    <p class="case-overline">ANOU STORE — PARFUMS & BRUMES</p>
+    <h2>Le parfum a son univers.<br><em>La boutique aussi.</em></h2>
+    <p class="case-lead">Une boutique en ligne pensée pour faire découvrir une collection, guider le choix et simplifier la commande — avec un espace de gestion conçu pour le quotidien.</p>
+    <div class="case-tags"><span>Direction d’interface</span><span>Développement e-commerce</span><span>Back-office métier</span></div>
+  </div>
+
+  <div class="case-main-grid">
+    <div class="case-browser">
+      <div class="case-browser-bar">
+        <div class="case-browser-dots"><i></i><i></i><i></i></div>
+        <span class="case-browser-url">anoustore.onrender.com</span>
+        <a href="https://anoustore.onrender.com/" target="_blank" rel="noopener">Ouvrir ↗</a>
+      </div>
+      <div class="case-browser-view">
+        <iframe src="https://anoustore.onrender.com/" title="Aperçu réel et interactif de la boutique Anou Store" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+      <div class="case-browser-caption"><span>APERÇU EN DIRECT</span><span>Le site reste interactif</span></div>
+    </div>
+    <aside class="case-summary">
+      <div class="case-summary-top"><span class="case-small-label">LE PROJET</span><span class="case-status"><i></i> EN LIGNE</span></div>
+      <h3>Anou Store</h3>
+      <p class="case-summary-copy">Une expérience digitale dédiée à la parfumerie, de la découverte des produits jusqu’au suivi de la commande.</p>
+      <div class="case-summary-line"><span>Type</span><b>Boutique e-commerce</b></div>
+      <div class="case-summary-line"><span>Univers</span><b>Parfums & brumes</b></div>
+      <div class="case-summary-line"><span>Réalisation</span><b>Conception & développement</b></div>
+      <div class="case-summary-line"><span>Accès</span><b>Web · mobile-first</b></div>
+      <a class="case-visit-link" href="https://anoustore.onrender.com/" target="_blank" rel="noopener">Visiter Anou Store <span>↗</span></a>
+    </aside>
+  </div>
+
+  <div class="case-mobile-row">
+    <div class="case-mobile-copy">
+      <span class="case-small-label">UNE EXPÉRIENCE MOBILE</span>
+      <h3>La boutique<br>dans la poche.</h3>
+      <p>Catalogue, recherche, fiches parfum et commande : le parcours client est conçu pour rester confortable sur un écran de téléphone.</p>
+      <ul class="case-tick-list">
+        <li>Recherche et sélection par maison</li>
+        <li>Fiches produits et favoris client</li>
+        <li>Panier et commande en trois étapes</li>
+      </ul>
+      <a class="case-text-link" href="https://anoustore.onrender.com/#catalogue" target="_blank" rel="noopener">Explorer le catalogue ↗</a>
+    </div>
+    <div class="case-phone-stage">
+      <div class="case-phone">
+        <div class="case-phone-camera"></div>
+        <div class="case-phone-screen">
+          <iframe src="https://anoustore.onrender.com/#catalogue" title="Catalogue Anou Store dans une fenêtre mobile réelle et interactive" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+      </div>
+      <span class="case-phone-caption">CATALOGUE · APERÇU MOBILE INTERACTIF</span>
+    </div>
+  </div>
+
+  <div class="case-capabilities">
+    <div class="case-section-heading">
+      <span class="case-small-label">CÔTÉ CLIENT</span>
+      <h3>Un parcours conçu autour du produit.</h3>
+      <p>Les fonctions essentielles d’une boutique spécialisée, réunies dans une interface cohérente.</p>
+    </div>
+    <div class="case-capability-grid">
+      <article><span class="case-capability-no">01</span><div><h4>Découvrir</h4><p>Vitrine éditorialisée, collections, carrousels saisonniers et catalogue dédié aux parfums et aux brumes.</p></div></article>
+      <article><span class="case-capability-no">02</span><div><h4>Choisir</h4><p>Recherche, sélection par maison, filtres, fiches détaillées, notes olfactives et favoris associés au compte.</p></div></article>
+      <article><span class="case-capability-no">03</span><div><h4>Commander</h4><p>Panier, vérification du stock et parcours de commande progressif en trois étapes, adapté au mobile.</p></div></article>
+      <article><span class="case-capability-no">04</span><div><h4>Fidéliser</h4><p>Espace client, historique des commandes et mécanisme de fidélité avec récompense à la dixième commande.</p></div></article>
+    </div>
+  </div>
+
+  <div class="case-admin" id="anou-details">
+    <div class="case-admin-intro">
+      <span class="case-small-label">COULISSES DU PROJET</span>
+      <h3>Un back-office pensé<br><em>pour gérer, pas subir.</em></h3>
+      <p>L’espace d’administration est privé. Plutôt que d’en afficher une capture reconstituée, voici les modules réellement développés pour piloter la boutique.</p>
+    </div>
+    <div class="case-admin-grid">
+      <article><span>01 / CATALOGUE</span><h4>Produits & collections</h4><p>Gestion distincte des parfums et des brumes, des prix, des stocks, des descriptions et des visuels.</p></article>
+      <article><span>02 / COMMANDES</span><h4>Suivi des ventes</h4><p>Consultation et gestion des commandes, des informations clients et des statuts de traitement.</p></article>
+      <article><span>03 / VITRINE</span><h4>Contenus éditoriaux</h4><p>Gestion des éléments de présentation et des médias de la vitrine, avec organisation et ordre d’affichage.</p></article>
+      <article><span>04 / FIDÉLITÉ</span><h4>Relation client</h4><p>Comptes clients, favoris et suivi des récompenses liées au programme de fidélité.</p></article>
+    </div>
+    <div class="case-private-note"><span class="case-lock" aria-hidden="true">⌑</span><span>Interface interne non publique — présentation fonctionnelle, sans fausse capture d’écran.</span></div>
+  </div>
+
+  <div class="case-architecture">
+    <div class="case-section-heading">
+      <span class="case-small-label">ARCHITECTURE TECHNIQUE</span>
+      <h3>Les briques derrière l’expérience.</h3>
+      <p>Une architecture organisée autour de l’interface client, des données, des services connectés et du déploiement.</p>
+    </div>
+    <div class="case-architecture-grid">
+      <article class="case-arch-node">
+        <span class="case-arch-step">01</span><span class="case-arch-kicker">INTERFACE</span>
+        <h4>Frontend</h4><p>HTML5 · CSS3 · JavaScript</p>
+        <ul><li>Catalogue & fiches produits</li><li>Panier & commande</li><li>Espace client & administration</li></ul>
+      </article>
+      <div class="case-arch-connector" aria-hidden="true">↔</div>
+      <article class="case-arch-node">
+        <span class="case-arch-step">02</span><span class="case-arch-kicker">DONNÉES & ACCÈS</span>
+        <h4>Supabase</h4><p>Auth · PostgreSQL</p>
+        <ul><li>Authentification client</li><li>Données du catalogue</li><li>Commandes & fidélité</li></ul>
+      </article>
+      <div class="case-arch-connector" aria-hidden="true">↔</div>
+      <article class="case-arch-node">
+        <span class="case-arch-step">03</span><span class="case-arch-kicker">SERVICES CONNECTÉS</span>
+        <h4>Intégrations</h4><p>Telegram Bot API</p>
+        <ul><li>Notifications de commandes</li><li>GitHub Actions</li><li>Automatisation des médias</li></ul>
+      </article>
+    </div>
+    <div class="case-deploy-strip"><span>VERSIONING <b>Git · GitHub</b></span><i></i><span>DÉPLOIEMENT <b>Render</b></span><i></i><span>WORKFLOWS <b>GitHub Actions</b></span></div>
+  </div>
+  <div class="case-closing">
+    <div><span class="case-small-label">RÉSULTAT</span><h3>Une boutique complète.<br><em>Un outil de travail au quotidien.</em></h3></div>
+    <a class="btn" href="https://anoustore.onrender.com/" target="_blank" rel="noopener">Voir la boutique en ligne ↗</a>
+  </div>
 </div>
-<div class="project-actions"><a class="btn" href="https://anoustore.onrender.com/" target="_blank" rel="noopener">Visiter le site en ligne ↗</a><a class="btn ghost" href="#anou-details">Détails techniques</a></div>
-</div>
-</article>
-<div class="project-details" id="anou-details">
-<div class="detail"><h4>Une vitrine immersive</h4><p>Univers visuel noir, or et nuances olfactives, carrousels éditorialisés, catalogue parfums et brumes, fiches détaillées, recherche par nom ou maison et favoris associés au compte client.</p></div>
-<div class="detail"><h4>Un back-office métier</h4><p>Espace d'administration pour gérer produits, prix, stocks, visuels, commandes, clients et contenus de vitrine. Les parfums et les brumes disposent de rubriques de gestion distinctes au sein du même catalogue.</p></div>
-<div class="detail"><h4>Architecture & intégrations</h4><p>Interface HTML, CSS et JavaScript ; authentification Supabase Auth et données PostgreSQL ; notifications de commandes via Telegram Bot API. GitHub et Render assurent le versioning et le déploiement, avec des workflows GitHub Actions pour automatiser certaines opérations sur les images.</p></div>
-</div>
-</div></section>
+</section>
 
 <section class="section" id="methode"><div class="wrap">
 <div class="section-head"><div><div class="label">04 / Méthode de travail</div><h2>Un processus clair,<br>du cadrage à la livraison.</h2></div><p>Un échange direct, des étapes compréhensibles et une validation progressive avant la mise en production.</p></div>
